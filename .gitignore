@@ -40,3 +40,10 @@ bun.lock
 .claude/memory/
 career-dashboard
 package-lock.json
+# CocoIndex Code (ccc)
+/.cocoindex_code/
+*.pem
+credentials.json
+*_rsa
+.netrc
+.env.*
