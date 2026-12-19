@@ -47,3 +47,5 @@ credentials.json
 *_rsa
 .netrc
 .env.*
+
+/modern-resume/
